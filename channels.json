@@ -1,0 +1,45 @@
+{
+  "_help": "channel = channel_id (UC...) أو @handle أو search:اسم القناة (بحث تلقائي، وبيطبع اسم القناة اللي لقاها عشان تتأكد). type: official|news|analyst|highlights. zamalek_only=false يعني القناة عامة وبتتفلتر بكلمة الزمالك.",
+  "channels": [
+    {
+      "name": "Zamalek TV (قناة الزمالك)",
+      "channel": "UCeFU0ebL1MK2KlBFniRs6Iw",
+      "type": "official",
+      "zamalek_only": true
+    },
+    {
+      "name": "خطين حمر",
+      "channel": "@KhateinHomr",
+      "type": "analyst",
+      "zamalek_only": true
+    },
+    {
+      "name": "في الشبكة",
+      "channel": "@fishabaka",
+      "type": "analyst",
+      "zamalek_only": false
+    },
+    {
+      "name": "الشابوني",
+      "channel": "@abdelrahmanel-shabouny--8467",
+      "type": "analyst",
+      "zamalek_only": false
+    },
+    {
+      "name": "Youssef Esmail",
+      "channel": "@YoussefEsmail",
+      "type": "analyst",
+      "zamalek_only": true
+    }
+  ],
+  "keywords": [
+    "الزمالك",
+    "زمالك",
+    "الأبيض",
+    "الابيض",
+    "نادي الزمالك",
+    "zamalek"
+  ],
+  "max_per_channel": 15,
+  "max_total": 300
+}
