@@ -1,1 +1,4 @@
 __pycache__/
+family-chat/functions/node_modules/
+firebase-debug.log
+firestore-debug.log
