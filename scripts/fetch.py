@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """يسحب آخر فيديوهات القنوات من RSS بتاع يوتيوب (مجاني، بدون مفتاح) ويصنفها ويكتب data/videos.json"""
-import json, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import html as htmllib, json, os, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -74,6 +74,35 @@ def fetch_channel(ch, keywords, limit):
     return out
 
 
+CAT_ICON = {"news": "📰 أخبار", "highlights": "⚽ ملخص", "analysis": "🎙 تحليل"}
+
+
+def notify_telegram(new_videos):
+    """يبعت الفيديوهات الجديدة على تليجرام (لو TELEGRAM_BOT_TOKEN و TELEGRAM_CHAT_ID متظبطين)."""
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not (token and chat) or not new_videos:
+        return
+    now = datetime.now(timezone.utc)
+    fresh = []
+    for v in new_videos:  # تجاهل الفيديوهات القديمة (أكتر من 24 ساعة) عشان ما نغرقش القناة
+        try:
+            age = now - datetime.fromisoformat(v["published"])
+        except Exception:
+            continue
+        if age.total_seconds() < 86400:
+            fresh.append(v)
+    for v in sorted(fresh, key=lambda x: x["published"])[:8]:
+        text = (f"{CAT_ICON.get(v['category'], '')}\n<b>{htmllib.escape(v['title'])}</b>\n"
+                f"{htmllib.escape(v['channel'])}\n{v['url']}")
+        data = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML"}).encode()
+        try:
+            urllib.request.urlopen(urllib.request.Request(
+                f"https://api.telegram.org/bot{token}/sendMessage", data=data), timeout=30).read()
+            print(f"TG  أُرسل: {v['title'][:50]}")
+        except Exception as ex:
+            print(f"TG ERR: {type(ex).__name__}", file=sys.stderr)
+
+
 def main():
     cfg = json.loads((ROOT / "channels.json").read_text(encoding="utf-8"))
     out_path = ROOT / "data" / "videos.json"
@@ -101,6 +130,8 @@ def main():
         "videos": items,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(items)} فيديو | أخطاء: {len(errors)}")
+    if old:  # أول تشغيل (قاعدة فاضية) ما نبعتش إشعارات
+        notify_telegram([v for v in items if v["id"] not in old])
 
 
 if __name__ == "__main__":
