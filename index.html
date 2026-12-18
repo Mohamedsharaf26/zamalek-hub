@@ -4,13 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#b3122d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الزمالك هَب">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>الزمالك هَب — أخبار وملخصات وتحليلات</title>
 <style>
   :root{--red:#b3122d;--bg:#f6f6f7;--card:#fff;--tx:#17171a;--mut:#6b6b76;--bd:#e4e4e8}
   @media(prefers-color-scheme:dark){:root{--bg:#121214;--card:#1c1c20;--tx:#f1f1f3;--mut:#9a9aa5;--bd:#2a2a30}}
   *{box-sizing:border-box}
   body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--tx)}
-  header{background:var(--red);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #0003}
+  header{background:var(--red);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 14px;position:sticky;top:0;z-index:5;box-shadow:0 2px 8px #0003}
   .top{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
   h1{font-size:1.15rem;margin:0}
   #upd{font-size:.75rem;opacity:.85}
@@ -109,6 +116,7 @@ async function load(){
   }catch(e){all=[]}
   render();
 }
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
 load();setInterval(load,10*60e3);
 </script>
 </body>
