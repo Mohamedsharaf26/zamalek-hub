@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-18T14:41:16+00:00",
+ "updated": "2026-12-18T15:34:48+00:00",
  "videos": [
+  {
+   "id": "FbVoB12713Q",
+   "title": "أزمة السوبر",
+   "channel": "Zamalek TV (قناة الزمالك)",
+   "published": "2026-12-18T14:47:55+00:00",
+   "thumb": "https://i.ytimg.com/vi/FbVoB12713Q/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=FbVoB12713Q",
+   "category": "news"
+  },
+  {
+   "id": "9wtgGOfVuac",
+   "title": "الحظ عاند الزمالك",
+   "channel": "Zamalek TV (قناة الزمالك)",
+   "published": "2026-12-18T14:44:08+00:00",
+   "thumb": "https://i.ytimg.com/vi/9wtgGOfVuac/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=9wtgGOfVuac",
+   "category": "news"
+  },
   {
    "id": "iy4fzoLzXNY",
    "title": "لية الزمالك لم يكسب يبقي حظ",
