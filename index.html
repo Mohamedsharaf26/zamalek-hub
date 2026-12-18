@@ -25,6 +25,7 @@
   .tab{border:0;background:#ffffff26;color:#fff;padding:7px 14px;border-radius:20px;font:inherit;font-size:.9rem;cursor:pointer}
   .tab.on{background:#fff;color:var(--red);font-weight:700}
   #q{flex:1;min-width:140px;border:0;border-radius:20px;padding:8px 14px;font:inherit;font-size:.9rem}
+  #ref.spin{animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
   main{max-width:1100px;margin:16px auto;padding:0 12px 40px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
   .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:transform .15s}
@@ -49,7 +50,7 @@
 </head>
 <body>
 <header>
-  <div class="top"><h1>⚪ الزمالك هَب</h1><span id="upd"></span></div>
+  <div class="top"><h1>⚪ الزمالك هَب</h1><span><span id="upd"></span> <button id="ref" class="tab" style="padding:5px 10px" aria-label="تحديث">⟳</button></span></div>
   <div class="bar">
     <button class="tab on" data-c="all">الكل</button>
     <button class="tab" data-c="news">أخبار</button>
@@ -110,14 +111,23 @@ document.onkeydown=e=>{if(e.key==="Escape")close_()};
 
 async function load(){
   try{
-    const d=await (await fetch("data/videos.json?"+Date.now())).json();
+    const d=await (await fetch("data/videos.json?t="+Date.now(),{cache:"no-store"})).json();
     all=d.videos||[];
     $("#upd").textContent="آخر تحديث: "+ago(d.updated);
   }catch(e){all=[]}
   render();
 }
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
-load();setInterval(load,10*60e3);
+async function refresh(){const b=$("#ref");b.classList.add("spin");await load();setTimeout(()=>b.classList.remove("spin"),500)}
+$("#ref").onclick=refresh;
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)refresh()});
+window.addEventListener("focus",refresh);
+window.addEventListener("online",refresh);
+// سحب لتحت من أعلى الصفحة للتحديث
+let y0=null;
+addEventListener("touchstart",e=>{y0=scrollY===0?e.touches[0].clientY:null},{passive:true});
+addEventListener("touchend",e=>{if(y0!==null&&e.changedTouches[0].clientY-y0>90)refresh();y0=null},{passive:true});
+refresh();setInterval(load,5*60e3);
 </script>
 </body>
 </html>
