@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "*/30 * * * *"   # كل 30 دقيقة
   workflow_dispatch: {}
+concurrency:
+  group: update-videos
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
