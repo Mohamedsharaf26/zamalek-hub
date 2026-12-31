@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-31T00:45:58+00:00",
+ "updated": "2026-12-31T01:54:04+00:00",
  "videos": [
+  {
+   "id": "Zl7NIsvwVEU",
+   "title": "ليلة المباراة - حلقة الأربعاء مع (أحمد عطا ومحمد خليفة) 30/12/2026 - الحلقة الكاملة",
+   "channel": "Zamalek TV (قناة الزمالك)",
+   "published": "2026-12-31T00:52:04+00:00",
+   "thumb": "https://i.ytimg.com/vi/Zl7NIsvwVEU/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Zl7NIsvwVEU",
+   "category": "news"
+  },
+  {
+   "id": "u-nj8Q1zw_4",
+   "title": "اختيارات عطا وخليفة للتشكيل الأنسب للزمالك أمام الشرقية إنبي.. ورؤية فنية لكيفية خوض الأبيض اللقاء",
+   "channel": "Zamalek TV (قناة الزمالك)",
+   "published": "2026-12-31T00:48:52+00:00",
+   "thumb": "https://i.ytimg.com/vi/u-nj8Q1zw_4/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=u-nj8Q1zw_4",
+   "category": "news"
+  },
   {
    "id": "mAvyNvZDBkE",
    "title": "خليفة وعطا يستعرضان تاريخ مواجهات الزمالك والشرقية إنبي والتشكيل المتوقع..وتحليل لأبرز عناصر الخطورة",
@@ -2681,24 +2699,6 @@
    "published": "2026-12-19T22:27:58+00:00",
    "thumb": "https://i.ytimg.com/vi/QjUykPwj56A/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=QjUykPwj56A",
-   "category": "news"
-  },
-  {
-   "id": "p1i-hQpvHNQ",
-   "title": "خليفة وعطا يحللان تشكيل الزمالك في بداية مواجهة يانج أفريكانز وأفكار معتمد جمال الفنية #فن_وهندسة",
-   "channel": "Zamalek TV (قناة الزمالك)",
-   "published": "2026-12-19T22:27:52+00:00",
-   "thumb": "https://i.ytimg.com/vi/p1i-hQpvHNQ/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=p1i-hQpvHNQ",
-   "category": "analysis"
-  },
-  {
-   "id": "KuqFxiwhyP8",
-   "title": "حلقة السبت مع (محمد عبد الجليل) 19/12/2026 - الحلقة الكاملة #زملكاوي",
-   "channel": "Zamalek TV (قناة الزمالك)",
-   "published": "2026-12-19T22:26:25+00:00",
-   "thumb": "https://i.ytimg.com/vi/KuqFxiwhyP8/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=KuqFxiwhyP8",
    "category": "news"
   }
  ]
