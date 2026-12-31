@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-31T15:42:51+00:00",
+ "updated": "2026-12-31T16:43:39+00:00",
  "videos": [
+  {
+   "id": "mANQqp-6nXg",
+   "title": "الأستوديو التحليلي بعد مباراة الزمالك والشرقية إنبي في كأس مصر",
+   "channel": "Zamalek TV (قناة الزمالك)",
+   "published": "2026-12-31T16:32:16+00:00",
+   "thumb": "https://i.ytimg.com/vi/mANQqp-6nXg/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=mANQqp-6nXg",
+   "category": "analysis"
+  },
+  {
+   "id": "KTTG8zKsNew",
+   "title": "لاعيبة الزمالك المستهترة هما سبب خروج الزمالك من كاس مصر قدام انبي",
+   "channel": "Youssef Esmail",
+   "published": "2026-12-31T16:29:06+00:00",
+   "thumb": "https://i.ytimg.com/vi/KTTG8zKsNew/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=KTTG8zKsNew",
+   "category": "analysis"
+  },
   {
    "id": "UG9KGueqtZQ",
    "title": "رد فعل - الزمالك 0-1 الشرقية إنبي ❌ لاعيبة اونطه هاتوا فلوسنا",
    "channel": "في الشبكة",
-   "published": "2026-12-31T14:52:01+00:00",
+   "published": "2026-12-31T15:59:03+00:00",
    "thumb": "https://i.ytimg.com/vi/UG9KGueqtZQ/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=UG9KGueqtZQ",
    "category": "analysis"
@@ -2681,24 +2699,6 @@
    "published": "2026-12-19T23:07:23+00:00",
    "thumb": "https://i.ytimg.com/vi/zVDjYjQj3Os/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=zVDjYjQj3Os",
-   "category": "news"
-  },
-  {
-   "id": "E2Xn9ViFoss",
-   "title": "أرقام مثيرة للفارس الأبيض بعد التفوق الإفريقي 🔥💫 #فن_وهندسة",
-   "channel": "Zamalek TV (قناة الزمالك)",
-   "published": "2026-12-19T22:52:04+00:00",
-   "thumb": "https://i.ytimg.com/vi/E2Xn9ViFoss/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=E2Xn9ViFoss",
-   "category": "news"
-  },
-  {
-   "id": "bNnw7Fa8Uoc",
-   "title": "حلقة السبت مع (محمد خليفة و أحمد عطا) 19/12/2026 - الحلقة الكاملة #فن_وهندسة",
-   "channel": "Zamalek TV (قناة الزمالك)",
-   "published": "2026-12-19T22:31:07+00:00",
-   "thumb": "https://i.ytimg.com/vi/bNnw7Fa8Uoc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=bNnw7Fa8Uoc",
    "category": "news"
   }
  ]
