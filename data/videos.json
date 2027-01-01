@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T11:14:48+00:00",
+ "updated": "2027-01-01T12:08:55+00:00",
  "videos": [
+  {
+   "id": "Wgo-L9dl9v0",
+   "title": "تحليل الزمالك والشرقية إنبي 🚨 3 متهمين في كارثة الخروج من كأس مصر! | في الشبكة",
+   "channel": "في الشبكة",
+   "published": "2027-01-01T11:30:27+00:00",
+   "thumb": "https://i.ytimg.com/vi/Wgo-L9dl9v0/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Wgo-L9dl9v0",
+   "category": "analysis"
+  },
   {
    "id": "pS2iU65FhsM",
    "title": "فن وهندسة  - حلقة الخميس مع (أحمد عطا ومحمد خليفة) 31/12/2026 - الحلقة الكاملة",
@@ -2690,15 +2699,6 @@
    "published": "2026-12-20T20:55:22+00:00",
    "thumb": "https://i.ytimg.com/vi/AifUI8o5jFw/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=AifUI8o5jFw",
-   "category": "news"
-  },
-  {
-   "id": "S92ed8tQ6LM",
-   "title": "سلسلة انتصارات تاريخية للزمالك💥💥#زملكاوي",
-   "channel": "Zamalek TV (قناة الزمالك)",
-   "published": "2026-12-20T20:41:46+00:00",
-   "thumb": "https://i.ytimg.com/vi/S92ed8tQ6LM/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=S92ed8tQ6LM",
    "category": "news"
   }
  ]
