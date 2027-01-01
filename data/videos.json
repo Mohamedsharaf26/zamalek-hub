@@ -1,6 +1,24 @@
 {
- "updated": "2027-01-01T01:59:07+00:00",
+ "updated": "2027-01-01T02:52:18+00:00",
  "videos": [
+  {
+   "id": "pS2iU65FhsM",
+   "title": "فن وهندسة  - حلقة الخميس مع (أحمد عطا ومحمد خليفة) 31/12/2026 - الحلقة الكاملة",
+   "channel": "Zamalek TV (قناة الزمالك)",
+   "published": "2027-01-01T02:05:05+00:00",
+   "thumb": "https://i.ytimg.com/vi/pS2iU65FhsM/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=pS2iU65FhsM",
+   "category": "news"
+  },
+  {
+   "id": "zjvWZAXQJMY",
+   "title": "\"كلف الزمالك الخروج من الكأس\".. عطا وخليفة يحللان الفرص الضائعة والثقة الزائدة من بعض اللاعبين",
+   "channel": "Zamalek TV (قناة الزمالك)",
+   "published": "2027-01-01T02:02:47+00:00",
+   "thumb": "https://i.ytimg.com/vi/zjvWZAXQJMY/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=zjvWZAXQJMY",
+   "category": "analysis"
+  },
   {
    "id": "9wsRXaCHpRU",
    "title": "زملكاوي - حلقة الخميس مع (محمد عبدالجليل) 31/12/2026 - الحلقة الكاملة",
@@ -2681,24 +2699,6 @@
    "published": "2026-12-20T20:41:46+00:00",
    "thumb": "https://i.ytimg.com/vi/S92ed8tQ6LM/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=S92ed8tQ6LM",
-   "category": "news"
-  },
-  {
-   "id": "IqjvQok7uBc",
-   "title": "ازاي الونش ولاعب تاني مفاجاة صلحوا اخطاء نص الملعب ؟ لقطات ماخدتش بالك منها في ماتش الزمالك ويانج",
-   "channel": "Youssef Esmail",
-   "published": "2026-12-20T19:30:37+00:00",
-   "thumb": "https://i.ytimg.com/vi/IqjvQok7uBc/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=IqjvQok7uBc",
-   "category": "analysis"
-  },
-  {
-   "id": "Dx1CDAmojew",
-   "title": "أفضل لاعب وسط مهاجم في الزمالك خلال 2026 🏹⚽#زمالك_أونلاين",
-   "channel": "Zamalek TV (قناة الزمالك)",
-   "published": "2026-12-20T19:20:20+00:00",
-   "thumb": "https://i.ytimg.com/vi/Dx1CDAmojew/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=Dx1CDAmojew",
    "category": "news"
   }
  ]
