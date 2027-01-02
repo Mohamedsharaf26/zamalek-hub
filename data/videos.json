@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-02T11:59:34+00:00",
+ "updated": "2027-01-02T12:46:55+00:00",
  "videos": [
+  {
+   "id": "Un7kbq7ZVN8",
+   "title": "كارثة الكور الثابتة في الزمالك مع معتمد جمال #الزمالك",
+   "channel": "Youssef Esmail",
+   "published": "2027-01-02T12:13:26+00:00",
+   "thumb": "https://i.ytimg.com/vi/Un7kbq7ZVN8/hqdefault.jpg",
+   "url": "https://www.youtube.com/watch?v=Un7kbq7ZVN8",
+   "category": "analysis"
+  },
   {
    "id": "NZ-gkmzfpX0",
    "title": "حصاد اليوم - حلقة الجمعة مع (مها صبري) 1/1/2027 - الحلقة الكاملة",
@@ -2690,15 +2699,6 @@
    "published": "2026-12-21T18:22:48+00:00",
    "thumb": "https://i.ytimg.com/vi/nepD_z8jnTI/hqdefault.jpg",
    "url": "https://www.youtube.com/watch?v=nepD_z8jnTI",
-   "category": "news"
-  },
-  {
-   "id": "-Wl5LycvtLE",
-   "title": "فرحة الصدارة في صورة واحدة! 📸 مينا ماهر يرصد سيلفي أحمد شريف ونجوم الزمالك بعد اعتلاء قمة المجموعة",
-   "channel": "Zamalek TV (قناة الزمالك)",
-   "published": "2026-12-21T17:57:08+00:00",
-   "thumb": "https://i.ytimg.com/vi/-Wl5LycvtLE/hqdefault.jpg",
-   "url": "https://www.youtube.com/watch?v=-Wl5LycvtLE",
    "category": "news"
   }
  ]
